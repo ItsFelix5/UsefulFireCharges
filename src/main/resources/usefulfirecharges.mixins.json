@@ -4,8 +4,7 @@
   "package": "usefulfirecharges.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-  ],
-  "client": [
+    "FireChargeItemMixin"
   ],
   "injectors": {
     "defaultRequire": 1

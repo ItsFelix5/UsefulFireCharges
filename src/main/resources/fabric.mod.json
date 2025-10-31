@@ -3,23 +3,12 @@
   "id": "usefulfirecharges",
   "version": "${version}",
   "name": "UsefulFireCharges",
-  "description": "",
-  "authors": [],
-  "contact": {},
-  "license": "MIT",
   "icon": "assets/usefulfirecharges/icon.png",
-  "environment": "server",
+    "description": "Adds fire charges with customizable strength to Minecraft.",
+  "license": "MIT",
+  "environment": "*",
   "entrypoints": {
-    "main": [
-      "usefulfirecharges.Main"
-    ]
+    "main": ["usefulfirecharges.Main"]
   },
-  "mixins": [
-    "usefulfirecharges.mixins.json"
-  ],
-  "depends": {
-    "fabricloader": ">=${loader_version}",
-    "fabric": "*",
-    "minecraft": "${minecraft_version}"
-  }
+  "mixins": ["usefulfirecharges.mixins.json"]
 }
